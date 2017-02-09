@@ -1,5 +1,7 @@
 ## Guides
+
 * [Set up Mongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo)
+* [Set up RoboMongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-RoboMongo)
 
 ## Software
 
