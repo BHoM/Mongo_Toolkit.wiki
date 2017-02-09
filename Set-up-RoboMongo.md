@@ -1,4 +1,4 @@
-## Set up sorftware
+## Set up software
 First install [RoboMongo](https://robomongo.org/) on your machine and make sure that you have a Mongo server to connect to. Either by [setting up a local one](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo) on your machine or by having an IP to a machine that has a server running.
 
 ## Connect to a server.
