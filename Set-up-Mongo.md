@@ -4,19 +4,15 @@ First download and install [MongoDB](https://www.mongodb.com/) and build the [Mo
 ## Set the right Mongo path on your computer
 
 * Write path in the search field on you start menu. Open "Edit the system environment variables".
-
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Path.PNG)
 
 * Open "Environment variables" window.
-
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Enciromental%20Variables.PNG)
 
 * Locate "Path" variable. Open "Edit" window for that Variable.
-
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/EditPath.PNG)
 
 * Locate your MongoDB\Server\3.4\bin folder and copy that path to the System Variable. Click OK.
-
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/CopyLink.PNG)
 
 ## Set up a local Mongo Server in Explorer
