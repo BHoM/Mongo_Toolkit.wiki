@@ -1,5 +1,5 @@
 ## Guides
-[Set up a Mongo Server]()
+[Set up Mongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo)
 
 ## Software
 
