@@ -4,18 +4,18 @@ First download and install [MongoDB](https://www.mongodb.com/) and build the [Mo
 ## Set the right Mongo path on your computer
 
 1. Write path in the search field on you start menu.
-2. Open the "Edit the system environment variables.
+2. Open "Edit the system environment variables".
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Path.PNG)
 
 
-1. Open the "Environment variables" window.
+1. Open "Environment variables" window.
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Enciromental%20Variables.PNG)
 
 
-1. Locate the "Path" variable.
-2. Open the "Edit" window for that Variable.
+1. Locate "Path" variable.
+2. Open "Edit" window for that Variable.
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/EditPath.PNG)
 
