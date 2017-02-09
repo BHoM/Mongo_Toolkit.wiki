@@ -1,7 +1,7 @@
-## Set up software. 
+## Set up software
 First download and install [MongoDB](https://www.mongodb.com/) and build the [Mongo_Toolkit](https://github.com/BuroHappoldEngineering/Mongo_Toolkit).
 
-## Set the right Mongo path on your computer.
+## Set the right Mongo path on your computer
 
 1. Write path in the search field on you start menu.
 2. Open the "Edit the system environment variables.
