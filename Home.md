@@ -1,6 +1,6 @@
 ## Introduction To Mongo
 
-* [What is Mongo?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo)
+* [What is Mongo?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/What-is-MongoDB%3F)
 
 ## Guides
 
