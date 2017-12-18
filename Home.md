@@ -1,4 +1,4 @@
-![](https://www.google.com.hk/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwinxNe59JPYAhWMkZQKHTjzC5AQjRx6BAgAEAY&url=https%3A%2F%2Fwww.logianalytics.com%2Fmongodb-3%2F&psig=AOvVaw2jA3V-Aiwybk827C6O1Kcy&ust=1513698493607503)
+![](https://www.logianalytics.com/wp-content/uploads/2015/09/MongoDB.png)
 
 ## Introduction To Mongo
 
