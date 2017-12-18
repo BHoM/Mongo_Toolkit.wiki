@@ -6,6 +6,7 @@
 
 * [Set up Mongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo)
 * [Set up RoboMongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-RoboMongo)
+* [MongoDB Queries in a Nutshell](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-RoboMongo)
 
 ## Software You'll Need to Download
 
