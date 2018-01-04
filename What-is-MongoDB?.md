@@ -12,6 +12,8 @@ When we talk of MongoDB, I want you to think of sieves. Yep, that's right, sieve
 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/82/Laboratory_sieves_BMK.jpg)
 
-When you put your data into MongoDB, its structured behind the scenes to allow you to create elaborate and fancy sieves that you can use to filter and even manipulate your data. This is much like the filtering data in Excel, however, with much more capability on how you can filter and also, because of the structuring of the data, with the ability to perform the filtering on massive databases (recall that its called MongoDB for hu**MONGO**us **D**ata**B**ases......cute, right?  Ya, they thought of it not me).
+When you put your data into MongoDB, its structured behind the scenes to allow you to create elaborate and fancy sieves that you can use to filter and even manipulate your data. This is much like the filtering data in Excel, however, with much more capability on how you can filter and also, because of the structuring of the data, with the ability to perform the filtering on massive databases (recall that its called MongoDB for hu**MONGO**us **D**ata**B**ases......cute, right?  Ya, they thought of it not me).  Also, as you will see, the structure of the data precludes the need for looping, which simplifies the coding language to set up these programmatic sieves (a huge plus considering most of us engineers are amateurs when it comes to coding).  We could easily envisage a database full of data on BH Employee's
 
-WIP
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Mongo%20Seive%20Sketch.jpg)
+
+Mongo allows us to quickly filter through and transform millions of lines of data, using clear, concise coding language that is easy to understand and debug.
