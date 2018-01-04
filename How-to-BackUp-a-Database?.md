@@ -10,4 +10,8 @@ Step 3) Type 'mongodump'.  Doing this will back up EVERYTHING in your mongo data
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Mongo%20Dump%20Step.JPG)
 
-mongorestore
+This writes the 'zipped' verion of your mongo database to the dump folder:
+
+![(https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Mongo%20Dump%20Folder.JPG)
+
+Step 2) Move the dump folder to the new location and use the 'mongorestore' command
