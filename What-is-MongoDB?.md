@@ -8,6 +8,10 @@ However, in recent years, we've seen that project are becoming more and more com
 
 So the question we must ask is "How will we manage our data in the future?" and if you're reading this Wikipage and a BH employee, you probably have already guess the answer.....MongDB!
 
-[SKETCH OF MONGO INNER WORKINGS FOR ENINGEERS]
+When we talk of MongoDB, I want you to think of sieves. Yep, that's right, sieves like these:
+
+![](https://upload.wikimedia.org/wikipedia/commons/8/82/Laboratory_sieves_BMK.jpg)
+
+When you put your data into MongoDB, its structured behind the scenes to allow you to create elaborate and fancy sieves that you can use to filter and even manipulate your data. This is much like the filtering data in Excel, however, with much more capability on how you can filter and also, because of the structuring of the data, with the ability to perform the filtering on massive databases (recall that its called MongoDB for hu**MONGO**us **D**ata**B**ases......cute, right?  Ya, they thought of it not me).
 
 WIP
