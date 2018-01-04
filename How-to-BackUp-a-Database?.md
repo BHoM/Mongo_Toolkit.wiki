@@ -8,6 +8,6 @@ Step 1) Type cmd into your windows start menu to bring up the command line
 Step 2) Change the directory to where you'd like to dump the mongo database (using the cd command)
 Step 3) Type 'mongodump'.  Doing this will back up EVERYTHING in your mongo database on your local server.  If you don't want to do everything and cherrypick databases and/or collections then its should be 'mongodump --db XXXXXX --collection YYYYY' where XXXXX is your preferred database name and YYYYY is your preferred collection.
 
-
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Mongo%20Dump%20Step.JPG)
 
 mongorestore
