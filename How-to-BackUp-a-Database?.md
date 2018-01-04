@@ -1,6 +1,6 @@
 WIP
 
-The simplest way - dump:
+The simplest way - **dump**:
 
 Think of this as zipping a folder then moving it somewhere, then unzipping it somewhere else.
 
