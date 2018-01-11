@@ -31,6 +31,8 @@ Ok, so how do we actually execute this on our Mongo Database?  Well, you could u
 
 Let's set up our aggregate function.  First, we open a collection:
 
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Aggregate%201.JPG)
+
 As you can see, when I open my collection, the default command Robot3T throws in is the find() command.  If we want to play with $aggregate commands, we need to remove this:
 
 db.getCollection('Model A Forces Database')**.find({})** -------->  db.getCollection('Model A Forces Database')
@@ -40,6 +42,8 @@ And in its place add the aggregate command:
 db.getCollection('Model A Forces Database')**.aggregate([JSON1,JSON2])**
 
 As you can see, the syntax has a set of [] that enlose the JSON queries.  In Robot3T, it will be most convenient to to set up the aggregate command with adding some returns to make the list more human readable:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Aggregate%202.JPG)
 
 ## _$project_
 
