@@ -7,7 +7,7 @@ As you will see, MongoDB's computer language is fairly easy to learn. Whilst it 
 **{"Key": Value}** or **{"Mongo Query Name": Stuff to Do}**
 
 Ok, now let's do some examples.  You'll need to do the following:
-1) Open an instance of MongoShell
+1) Open an instance of MongoShell [(Details Here)](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo#set-up-a-local-mongo-server-in-grasshopper)
 2) Open Robo3T
 
 # **Important Queries**
