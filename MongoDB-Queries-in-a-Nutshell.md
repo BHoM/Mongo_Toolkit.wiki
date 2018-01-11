@@ -35,9 +35,11 @@ As you can see, when I open my collection, the default command Robot3T throws in
 
 db.getCollection('Model A Forces Database')**.find({})** -------->  db.getCollection('Model A Forces Database')
 
-And in its play add the aggregate command:
+And in its place add the aggregate command:
 
-db.getCollection('Model A Forces Database')**.aggregate([ ])**
+db.getCollection('Model A Forces Database')**.aggregate([JSON1,JSON2])**
+
+As you can see, the syntax has a set of [] that enlose the JSON queries.  In Robot3T, it will be most convenient to to set up the aggregate command with adding some returns to make the list more human readable:
 
 ## _$project_
 
