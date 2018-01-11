@@ -8,14 +8,43 @@ As you will see, MongoDB's computer language is fairly easy to learn. Whilst it 
 
 Ok, now let's do some examples.  You'll need to do the following:
 1) Open an instance of MongoShell [(Details Here)](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo#set-up-a-local-mongo-server-in-grasshopper)
-2) Open Robo3T
+2) Open Robo3T [(Details Here)](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-RoboMongo#set-up-software)
 
 # **Important Queries**
+## _aggregate_
+
+The $aggregate function that executes a list of queries one after the other.  So let's break that down with what we already know:
+
+Queries = JSON objects
+Queries = Programmatic Sieves
+Programmatic Sieves = Filters for us to get to the #DataWeWant
+
+Therefore, by the transitive propery, the aggregate function takes in a list of JSONs and spits out the the subset of data from the database that we care about a.k.a the #DataWeWant.
+
+**Aggregate(database,List of JSONs) = #DataWeWant from database**
+
+When you use the grasshopper mongo tools, this is what is going on behind the scenes.  Recalling that all queries are JSON objects, we should expect to see that the aggregate command takes in a set of JSON objects.  To create this list, we will separate each query by a comma:
+
+**Aggregate(database,JSON1,JSON2,JSON3,...,JSON9999999) = #DataWeWant from database**
+
+Ok, so how do we actually execute this on our Mongo Database?  Well, you could use the MongoShell.  Or you could use the GrasshopperToolkit tools.  But one of the easiest mediums to debug you code is Robo3T.  This is because Robot3T has a skosh of intellesense that can help you understand where you have syntax errors in your aggregate command.  Recall that if you execute an aggregate command in Robo3T and it works, you can feed the exact same list of queries into Grasshopper using the Mongo Components and _it will yield the same result_.  Therefore, Robo3T is your best friend when you are just getting started with Mongo.
+
+Let's set up our aggregate function.  First, we open a collection:
+
+As you can see, when I open my collection, the default command Robot3T throws in is the find() command.  If we want to play with $aggregate commands, we need to remove this:
+
+db.getCollection('Model A Forces Database')**.find({})** -------->  db.getCollection('Model A Forces Database')
+
+And in its play add the aggregate command:
+
+db.getCollection('Model A Forces Database')**.aggregate([ ])**
 
 ## _$project_
+
+{$project: {FX: 1}}
 
 ## _$match_
 
 ## _$group_
 
-## _$aggregate_
+
