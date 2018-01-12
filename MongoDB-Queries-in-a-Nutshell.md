@@ -45,6 +45,10 @@ As you can see, the syntax has a set of [] that enlose the JSON queries.  In Rob
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Aggregate%202.JPG)
 
+In what follows, you will learn some common queries that will replace the JSON#'s in the picture above. 
+
+**THING THAT WILL ANNOY YOU ALERT**:  To execute any command in Robot3T you must use the **F5** key not the **ENTER** key.  This goes against everything you've ever known.....so be prepared to a bit of cussing when instead of Robot3T executing your code, it just returns to the next line of the commandline instead.
+
 ## _$project_
 
 {$project: {FX: 1}}
