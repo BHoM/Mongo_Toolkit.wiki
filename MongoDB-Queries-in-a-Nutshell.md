@@ -11,6 +11,9 @@ Ok, now let's do some examples.  You'll need to do the following:
 2) Open Robo3T [(Details Here)](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-RoboMongo#set-up-software)
 
 # **Important Queries**
+
+You can pick and choose any query to use, but one that will be pretty much necessary for the average engineering task will be aggregate:
+
 ## _aggregate_
 
 The $aggregate function that executes a list of queries one after the other.  So let's break that down with what we already know:
@@ -48,6 +51,8 @@ As you can see, the syntax has a set of [] that enlose the JSON queries.  In Rob
 In what follows, you will learn some common queries that will replace the JSON#'s in the picture above. 
 
 **THING THAT WILL ANNOY YOU ALERT**:  To execute any command in Robot3T you must use the **F5** key not the **ENTER** key.  This goes against everything you've ever known.....so be prepared to a bit of cussing when instead of Robot3T executing your code, it just returns to the next line of the commandline instead.
+
+So here are some of the best queries to throw inside an aggregate function:
 
 ## _$addFields_
 
