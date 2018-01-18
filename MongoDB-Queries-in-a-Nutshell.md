@@ -49,12 +49,22 @@ In what follows, you will learn some common queries that will replace the JSON#'
 
 **THING THAT WILL ANNOY YOU ALERT**:  To execute any command in Robot3T you must use the **F5** key not the **ENTER** key.  This goes against everything you've ever known.....so be prepared to a bit of cussing when instead of Robot3T executing your code, it just returns to the next line of the commandline instead.
 
-## _$project_
+## _$addFields_
 
-{$project: {FX: 1}}
+If you wish to **AUGMENT** your data, i.e. add parameters to it, this is your query.
 
 ## _$match_
 
+If you wish to **GRAB A SUBSET OF YOUR DATABASE** based on certain criteria, i.e. filter all data items based a conditional criteria, this is your query.
+
+
+## _$project_
+
+If you wish to **GET ONLY CERTAIN ASPECTS OF YOUR DATA** but for all of your database, i.e. I have a million items that all have properties X, Y, and Z, but I only care out the X and Y values, this is your query.
+
+{$project: {FX: 1}}
+
+
 ## _$group_
 
-
+If you wish to **TRANSFORM THE STRUCTURE OF YOUR DATA**, i.e. instead of having 10,000 lists of 2 items, having 2 lists of 10,000 items, this is your query.
