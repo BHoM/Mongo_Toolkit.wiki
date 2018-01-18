@@ -78,13 +78,13 @@ But you really cannot see what actually happened here.  What would be good is to
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%209.JPG)
 
- out of the 28873446 total documents in the database (and in under 12 seconds to boot).
+50,658 documents out of the 28,873,446 total documents in the database (and in under 12 seconds to boot).  Recall, thats enough data to max out 28 excel tabs in excel.
 
 We can always add to this as well:
 
-![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%2010.JPG)
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match11.JPG)
 
-Obviously, the more layers we add, the less we get back.
+Obviously, the more layers we add, the less we get back (and it takes a bit longer too, but still, pretty fast).
 
 We can even use the output of our $addFeilds as part of this:
 
