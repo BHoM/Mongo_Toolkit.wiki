@@ -58,9 +58,37 @@ So here are some of the best queries to throw inside an aggregate function:
 
 If you wish to **AUGMENT** your data, i.e. add parameters to it, this is your query.
 
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/addFeilds%201.JPG)
+
+In the example above, you can see that we've been able to append a new property to all our documents in the collection.  But most likely, you'll want the arguement of $addFields to be another function which will add data to each document on a case by case basis:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/addFeilds%202.JPG)
+
+So as you can see here, we're using a new function inside of the $addFields function called $in.  The $in function can help use test if a certain property is part of a provided list (here we're asking "For this specific document, does the property Bar_Number equal either 5353 or 5454).  As you can see, this allows us to write specific criteria for each document and in this case, we can use that information as the input to the next query in the aggregate (as we'll show in $match)
+
 ## _$match_
 
 If you wish to **GRAB A SUBSET OF YOUR DATABASE** based on certain criteria, i.e. filter all data items based a conditional criteria, this is your query.
+
+Here's a simple example of this:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%201.JPG)
+
+But you really cannot see what actually happened here.  What would be good is to see how many database documents match this criteria.  We can find this out by adding a little command at the end of the aggregate pipeline ( { $group: { _id: null, count: { $sum: 1 } } } ----- don't worry, you'll get this soon):
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%209.JPG)
+
+ out of the 28873446 total documents in the database (and in under 12 seconds to boot).
+
+We can always add to this as well:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%2010.JPG)
+
+Obviously, the more layers we add, the less we get back.
+
+We can even use the output of our $addFeilds as part of this:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%207.JPG)
 
 
 ## _$project_
