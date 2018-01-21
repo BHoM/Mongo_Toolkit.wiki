@@ -133,3 +133,8 @@ If you wish to **TRANSFORM THE STRUCTURE OF YOUR DATA**, i.e. instead of having 
 
 If you see this, don't despair - this is an easy one.  There is a set time limit that robo mongo has to execute a query.  If it takes too long, it gets cut off.  All you have to do is ovveride the default time limit by clicking "Change Shell Timeout" and you'll be good.
 
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Memory%20Limit%20Error.PNG)
+
+Again, this is another easy one.  Mongo can only access a small amount of your RAM by default.  You can ovveride this by adding  {allowDiskUse:true,cursor:{}} to the end of your aggregate command as such:
+
+
