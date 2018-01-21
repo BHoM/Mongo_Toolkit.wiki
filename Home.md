@@ -2,8 +2,8 @@
 
 ## Introduction To Mongo
 
-* [What is Mongo?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/What-is-MongoDB%3F)
-* [Why is MongoDB important for me?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Why-is-MongoDB-Important-for-me%3F)
+* [What is Mongo and Why is it Important to all BH Employees?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/What-is-MongoDB%3F)
+
 ## Guides
 
 * [Set up Mongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo)
