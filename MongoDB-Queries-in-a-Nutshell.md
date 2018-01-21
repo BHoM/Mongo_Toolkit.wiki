@@ -125,7 +125,9 @@ Here, I want to find Stress = F_X/Area.  As you can see, by using project, I can
 
 ## _$group_
 
-If you wish to **TRANSFORM THE STRUCTURE OF YOUR DATA**, i.e. instead of having 10,000 lists of 2 items, having 2 lists of 10,000 items, this is your query.
+If you wish to **TRANSFORM THE STRUCTURE OF YOUR DATA**, i.e. instead of having 30,000,000 documents with one value per document from 10,000 bars, having 10,000 documents with each document having 3,000 pieces of data per item, this is your query.
+
+
 
 ## _Common Robot Mongo Errors_
 
@@ -137,4 +139,4 @@ If you see this, don't despair - this is an easy one.  There is a set time limit
 
 Again, this is another easy one.  Mongo can only access a small amount of your RAM by default.  You can ovveride this by adding  {allowDiskUse:true,cursor:{}} to the end of your aggregate command as such:
 
-
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Memory%20Limit%20Error%202.PNG)
