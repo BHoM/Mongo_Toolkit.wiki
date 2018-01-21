@@ -127,7 +127,9 @@ Here, I want to find Stress = F_X/Area.  As you can see, by using project, I can
 
 If you wish to **TRANSFORM THE STRUCTURE OF YOUR DATA**, i.e. instead of having 30,000,000 documents with one value per document from 10,000 bars, having 10,000 documents with each document having 3,000 pieces of data per item, this is your query.
 
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/group%201.PNG)
 
+So as can be seen here, the anatomy of a $group function is two main parts - what do you want you new data structure to be governed by, and what data do you want to be in that data structure.  In this example, we do the former by setting the _id of each document to its Bar_Number.  We do the latter by utilizing the $push operator to push the vairable called F_X.  Have you noticed yet that when you call a document's property as a variable it needs to be in quotes and preceded by the dollar sign?  
 
 ## _Common Robot Mongo Errors_
 
