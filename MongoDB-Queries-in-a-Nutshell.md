@@ -101,8 +101,23 @@ We can even use the output of our $addFeilds as part of this:
 
 If you wish to **GET ONLY CERTAIN ASPECTS OF YOUR DATA** but for all of your database, i.e. I have a million items that all have properties X, Y, and Z, but I only care out the X and Y values, this is your query.
 
-{$project: {FX: 1}}
+In general, the syntax of this command will look like this:
 
+{$project: {xxx:1,yyy:1}}
+
+If the database documents held a property called zzz, this aspect of the document would be dropped for any subsequent aggregate commands.  For instance, in our forces database, look what happens if we apply this command:
+
+{$project: {F_X: 1}}
+
+Orignal DataStructure:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/project%202.PNG)
+
+DataStructure After $project:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/project%201.PNG)
+
+If you only care about part of you database for an aggregation pipeline, using $project can help you keep heavy computation at bay by letting mongo only carry along data that you care about:
 
 ## _$group_
 
