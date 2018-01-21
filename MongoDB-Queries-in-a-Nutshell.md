@@ -1,6 +1,6 @@
 # **Introduction**
 
-This wikipage will attempt to get you the 'low hanging fruit' in with MongoDB.  With the following commands, you can do 80% of what a typical BH engineer will have to do with their data.  If you want further information, please see MongoDB's online documentation: [MongoDB Reference Manual](https://docs.mongodb.com/manual/reference/operator/aggregation/).  
+This wikipage will attempt to get you the 'low hanging fruit' in with MongoDB and after reading it, you will by no means be a mongo master.  However, with the following commands, you can do 80% of what a typical BH engineer will have to do with their data and help you get past a decent amount of the learning curve to getting great results from MongoDB.  If you want further information, please see MongoDB's online documentation: [MongoDB Reference Manual](https://docs.mongodb.com/manual/reference/operator/aggregation/).  Also, googling "mongodb aggregate XXXXX" will also be useful to you as well when you want to search how to do XXXX, where XXXX is something like "greater than" or "less than" or "division", etc.
 
 As you will see, MongoDB's computer language is fairly easy to learn. Whilst it isn't extremely human readable, it is certainly more straightforward than things like nested loops.  All of MongoDB's language is based on [JSON](https://www.w3schools.com/js/js_json_intro.asp) syntax.  It is worth looking a bit at the sytanx before jumping into Mongo Queries.  Simply speaking, JSON script will usually look like this:
 
