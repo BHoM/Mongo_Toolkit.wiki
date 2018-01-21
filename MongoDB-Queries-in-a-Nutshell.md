@@ -74,11 +74,17 @@ Here's a simple example of this:
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%201.JPG)
 
-But you really cannot see what actually happened here.  What would be good is to see how many database documents match this criteria.  We can find this out by adding a little command at the end of the aggregate pipeline ( { $group: { _id: null, count: { $sum: 1 } } } ----- don't worry, you'll get this soon):
+But you really cannot see what actually happened here as our database has millions of documents and we can only see a few at a time.  What would be good is to see how many database documents match this criteria, which is something that if we're familiar with the project, we could probably calculate what this should be.  We can find this out by adding a little command at the end of the aggregate pipeline ( { $group: { _id: null, count: { $sum: 1 } } } ----- don't worry, you'll get this soon):
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/match%209.JPG)
 
-50,658 documents out of the 28,873,446 total documents in the database (and in under 12 seconds to boot).  Recall, thats enough data to max out 28 excel tabs in excel.
+50,658 documents out of the 28,873,446 total documents in the database (and in under 12 seconds to boot).  Recall, thats enough data to max out 28 excel tabs in excel.  I can back-track this number from first principles - I have a database full of information for 10,000ish bars.  Each bar has 5 points where data is reported.  Each point has 612 loadcases.
+
+(10,000ish bars)x(5points/bar)x(612 loadcases/point) = 30,000ish results in database  
+
+so its no surprise my match returns roughly 50,000 documents because:
+
+(10,000ish bars)x(5points/bar)x(61 loadcases/point) = 50,000 documents that match criteria of having loadcase 511.
 
 We can always add to this as well:
 
