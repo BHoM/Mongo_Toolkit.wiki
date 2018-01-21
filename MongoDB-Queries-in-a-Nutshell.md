@@ -121,6 +121,8 @@ If you only care about part of you database for an aggregation pipeline, using $
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/project%203.PNG)
 
+Here, I want to find Stress = F_X/Area.  As you can see, by using project, I can make my results not only show the result 'Stress', but also, the numbers that made that result.  This is a fundamental habit we must promote in BH - clear, visual, back-tracing of results built into all of our workflows.
+
 ## _$group_
 
 If you wish to **TRANSFORM THE STRUCTURE OF YOUR DATA**, i.e. instead of having 10,000 lists of 2 items, having 2 lists of 10,000 items, this is your query.
