@@ -117,7 +117,9 @@ DataStructure After $project:
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/project%202.PNG)
 
-If you only care about part of you database for an aggregation pipeline, using $project can help you keep heavy computation at bay by letting mongo only carry along data that you care about:
+If you only care about part of you database for an aggregation pipeline, using $project can not only help you keep heavy computation at bay by letting mongo only carry along data that you care about, but also (and more importantly), it can make it such that the calculations and operations you take care of in mongo are more human readable and verifiable:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/project%203.PNG)
 
 ## _$group_
 
