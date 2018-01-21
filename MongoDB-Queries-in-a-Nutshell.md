@@ -122,3 +122,10 @@ If you only care about part of you database for an aggregation pipeline, using $
 ## _$group_
 
 If you wish to **TRANSFORM THE STRUCTURE OF YOUR DATA**, i.e. instead of having 10,000 lists of 2 items, having 2 lists of 10,000 items, this is your query.
+
+## _Common Robot Mongo Errors_
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Change%20Shell%20Timeout.PNG)
+
+If you see this, don't despair - this is an easy one.  There is a set time limit that robo mongo has to execute a query.  If it takes too long, it gets cut off.  All you have to do is ovveride the default time limit by clicking "Change Shell Timeout" and you'll be good.
+
