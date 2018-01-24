@@ -145,7 +145,9 @@ Again, this is another easy one.  Mongo can only access a small amount of your R
 
 # A Note On Optimization
 
-https://docs.mongodb.com/manual/core/aggregation-pipeline-optimization/
+Note that much like in all other aspects of computational design, its best to get working on the basics then worry about making it better from there.  Once you've gotten used to mongo queries, then you may want to start focusing on the speed at which your queries return useful data to you.  Note than Mongo does try to help you with [optimization of your aggregation pipeline](https://docs.mongodb.com/manual/core/aggregation-pipeline-optimization/), however, there's nothing that will substitute some good old fashioned logic and testing in robomongo.
+
+For instance, in the exmample we just went through, what if I wanted to extract any document that had a Bar_Number of **4539** _or_ **5459** _and_ a Loadcase of **2** _or_ **4**?  There's plenty of ways to skin a cat, but some take longer than others:
 
 Completes in 70 seconds:
 
