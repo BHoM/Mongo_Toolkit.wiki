@@ -142,3 +142,31 @@ If you see this, don't despair - this is an easy one.  There is a set time limit
 Again, this is another easy one.  Mongo can only access a small amount of your RAM by default.  You can ovveride this by adding  {allowDiskUse:true,cursor:{}} to the end of your aggregate command as such:
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Memory%20Limit%20Error%202.PNG)
+
+# A Note On Optimization
+
+https://docs.mongodb.com/manual/core/aggregation-pipeline-optimization/
+
+Completes in 70 seconds:
+
+`db.getCollection('Model A FULL').aggregate([
+{$addFields: { Filter:{$and:[ {$in: ["$Bar_Number", [4539,5459]]},{$in: ["$Loadcase", [2,4]]}]}}},
+{$match: {Filter: true}}
+])`
+
+Completes in 105 seconds:
+
+`db.getCollection('Model A FULL').aggregate([
+{$project: { Bar_Number: 1,Loadcase: 1,Force_Position: 1, F_X: 1,F_Y: 1,F_Z: 1,M_X: 1,M_Y: 1, M_Z: 1, __Key__:1, Filter:{$and:[ {$in: ["$Bar_Number", [5353,5459]]},{$in: ["$Loadcase", [1,4]]}]}}},
+{$match: {Filter: true}}
+])`
+
+
+Completes in 130 seconds:
+
+`db.getCollection('Model A FULL').aggregate([
+{$project: { Bar_Number: 1,Loadcase: 1,Force_Position: 1, F_X: 1,F_Y: 1,F_Z: 1,M_X: 1,M_Y: 1, M_Z: 1, __Key__:1, isInBarList: {$in: ["$Bar_Number", [5353,5459]]}, isInLoadCaseList: {$in: ["$Loadcase", [1,4]]}}},
+{$match: {isInBarList: true}},
+{$match: {isInLoadCaseList: true}}
+])`
+
