@@ -149,14 +149,14 @@ Note that much like in all other aspects of computational design, its best to ge
 
 For instance, in the exmample we just went through, what if I wanted to extract any document that had a Bar_Number of **4539** _or_ **5459** _and_ a Loadcase of **2** _or_ **4**?  There's plenty of ways to skin a cat, but some take longer than others:
 
-Completes in 70 seconds:
+Method 1) Completes in 70 seconds:
 
 `db.getCollection('Model A FULL').aggregate([
 {$addFields: { Filter:{$and:[ {$in: ["$Bar_Number", [4539,5459]]},{$in: ["$Loadcase", [2,4]]}]}}},
 {$match: {Filter: true}}
 ])`
 
-Completes in 105 seconds:
+Method 2) Completes in 105 seconds:
 
 `db.getCollection('Model A FULL').aggregate([
 {$project: { Bar_Number: 1,Loadcase: 1,Force_Position: 1, F_X: 1,F_Y: 1,F_Z: 1,M_X: 1,M_Y: 1, M_Z: 1, __Key__:1, Filter:{$and:[ {$in: ["$Bar_Number", [5353,5459]]},{$in: ["$Loadcase", [1,4]]}]}}},
@@ -164,7 +164,7 @@ Completes in 105 seconds:
 ])`
 
 
-Completes in 130 seconds:
+Method 3) Completes in 130 seconds:
 
 `db.getCollection('Model A FULL').aggregate([
 {$project: { Bar_Number: 1,Loadcase: 1,Force_Position: 1, F_X: 1,F_Y: 1,F_Z: 1,M_X: 1,M_Y: 1, M_Z: 1, __Key__:1, isInBarList: {$in: ["$Bar_Number", [5353,5459]]}, isInLoadCaseList: {$in: ["$Loadcase", [1,4]]}}},
@@ -172,3 +172,12 @@ Completes in 130 seconds:
 {$match: {isInLoadCaseList: true}}
 ])`
 
+As you can see, by using different methods to query the database, we can effectively change our query response time by almost a factor of 2.  This should come as no surprise, if you had to explain all these in English here's what it'd look like:
+
+Method 1 is by far the most direct method:  'do you have both of these conditions?' and if so 'ok then come over here'.  
+
+Method 2 is a bit more indirect: 'push forward all the properties of the document, along with this new one, which is based on these 2 conditions' and if that new property is true then 'ok come over here'.  
+
+Method 3 is even more indirect: 'push forward all the properties of the document, along with two new one, which is based on these 2 conditions' and if the first new proporty is true the 'ok come over here' and then if you've come over here and your second new property is true the 'ok come over here again'.
+
+Even the English descriptions gets complicated!  In conclusion, Mongo queries are just like all other computer languages when it comes to efficiency - the more direct you are the faster it will go!
