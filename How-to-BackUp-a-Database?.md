@@ -24,7 +24,7 @@ Then you should see your cmd window go all matrix like and show crazy numbers fl
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Mongo%20Dump%20Restore%20Cmd%20Screen.JPG)
 
-As you can see, I didn't delete my database, so its telling me over and over its trying to write a certain document, but that document already exists so its moving on.  
+As you can see, I didn't delete my database, so its telling me over and over its trying to write a certain document, but that document already exists so its moving on.  Note - this is an INSERT ONLY operation - guids that are already in the database are _skipped_, not _overwritten_.
 
 Conclusion - a dump is a quick and easy way to make a copy of you mongo database either for backup or for copying and giving to another machine.  Obviously, this comes at the risk of duplication of data, so other methodologies such as replica sets may be a more efficient way of doing this.
 
