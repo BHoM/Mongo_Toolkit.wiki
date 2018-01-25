@@ -6,6 +6,12 @@ As you will see, MongoDB's computer language is fairly easy to learn. Whilst it 
 
 **{"Key": Value}** or **{"Mongo Query Name": Stuff to Do}**
 
+One important thing to understand is some terminology related to the hierarchy of MongoDB.  Don't be afraid because of the word hierarchy, you already do this in everything you do:
+
+![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Heirarchy.jpg)
+
+So a database houses collections which house documents and documents have various properties that they all share.  Same thing as how an excel file houses tabs which have rows of data where each row has various properties associated to it in each column.
+
 Ok, now let's do some examples.  You'll need to do the following:
 1) Open an instance of MongoShell [(Details Here)](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo#set-up-a-local-mongo-server-in-grasshopper)
 2) Open Robo3T [(Details Here)](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-RoboMongo#set-up-software)
