@@ -2,7 +2,7 @@
 
 ## Introduction To Mongo
 
-* [What is Mongo and Why is it Important to all BH Employees?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/What-is-MongoDB-and-Why-is-it-Important-to-_All_-BH-Employees-%3F)
+* [What is Mongo and Why is it Important to all BH Employees?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/What-is-MongoDB-and-Why-is-it-Important-to-All-BH-Employees-%3F)
 
 ## Guides
 
