@@ -2,15 +2,15 @@
 
 This wikipage will attempt to get you the 'low hanging fruit' in with MongoDB and after reading it, you will by no means be a mongo master.  However, with the following commands, you can do 80% of what a typical BH engineer will have to do with their data and help you get past a decent amount of the learning curve to getting great results from MongoDB.  If you want further information, please see MongoDB's online documentation: [MongoDB Reference Manual](https://docs.mongodb.com/manual/reference/operator/aggregation/).  Also, googling "mongodb aggregate XXXXX" will also be useful to you as well when you want to search how to do XXXX, where XXXX is something like "greater than" or "less than" or "division", etc.
 
-As you will see, MongoDB's computer language is fairly easy to learn. Whilst it isn't extremely human readable, it is certainly more straightforward than things like nested loops.  All of MongoDB's language is based on [JSON](https://www.w3schools.com/js/js_json_intro.asp) syntax.  It is worth looking a bit at the sytanx before jumping into Mongo Queries.  Simply speaking, JSON script will usually look like this:
+As you will see, MongoDB's computer language is fairly easy to learn. Whilst it isn't extremely human readable, it is certainly more straightforward and predicatable than things like nested loops.  All of MongoDB's language is based on [JSON](https://www.w3schools.com/js/js_json_intro.asp) syntax.  It is worth looking a bit at the syntax before jumping into Mongo Queries.  Simply speaking, JSON script will usually look like this:
 
-**{"Key": Value}** or **{"Mongo Query Name": Stuff to Do}**
+**{"Key": Value}** or with queries **{"Mongo Query Name": Stuff to Do}**
 
 One important thing to understand is some terminology related to the hierarchy of MongoDB.  Don't be afraid because of the word hierarchy, you already do this in everything you do:
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Mongo%20Wiki/Heirarchy.jpg)
 
-So a database houses collections which house documents and documents have various properties that they all share.  Same thing as how an excel file houses tabs which have rows of data where each row has various properties associated to it in each column.
+So a database houses collections which house documents and documents have various properties that they all share.  Same thing as how an excel file houses tabs which have rows of data where each row has various properties associated to it in each column. Recall that all documents in MongoDB are also JSONs.
 
 Ok, now let's do some examples.  You'll need to do the following:
 1) Open an instance of MongoShell [(Details Here)](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo#set-up-a-local-mongo-server-in-grasshopper)
@@ -18,21 +18,22 @@ Ok, now let's do some examples.  You'll need to do the following:
 
 # **Important Queries**
 
-You can pick and choose any query to use, but one that will be pretty much necessary for the average engineering task will be aggregate:
+In most cases, queries will be batch executed as part of a function called `aggregate`, so whilst its not a query per-se, it is a critical feature you will need to do useful things with queries:
 
 ## _aggregate_
 
 The $aggregate function that executes a list of queries one after the other.  So let's break that down with what we already know:
 
+Aggregate = function that executes a list of queries
 Queries = JSON objects
 Queries = Programmatic Sieves
 Programmatic Sieves = Filters for us to get to the #DataWeWant
 
-Therefore, by the transitive propery, the aggregate function takes in a list of JSONs and spits out the the subset of data from the database that we care about a.k.a the #DataWeWant.
+Therefore, by the transitive proper, the aggregate function takes in a list of JSONs and spits out the the subset of data from the database that we care about a.k.a the #DataWeWant, where any data is called a document, but really, is just another JSON.  Again, JSONs are the core syntax of MongoDB.
 
-**Aggregate(database,List of JSONs) = #DataWeWant from database**
+**Aggregate(database,collection,List of JSONs) = #DataWeWant from database**
 
-When you use the grasshopper mongo tools, this is what is going on behind the scenes.  Recalling that all queries are JSON objects, we should expect to see that the aggregate command takes in a set of JSON objects.  To create this list, we will separate each query by a comma:
+When you use the mongo tools via the BHoM in say grasshopper or dynamo, this is what is going on behind the scenes.  Recalling (again) that all queries are JSON objects, we should expect to see that the aggregate command takes in a list of JSON objects.  To create this list, we will separate each query by a comma:
 
 **Aggregate(database,JSON1,JSON2,JSON3,...,JSON9999999) = #DataWeWant from database**
 
