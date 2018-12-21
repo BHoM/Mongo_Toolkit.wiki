@@ -2,14 +2,14 @@
 
 ## Introduction To Mongo
 
-* [What is Mongo and Why is it Important to everyone?](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/What-is-MongoDB-and-Why-is-it-Important-to-All-BH-Employees-%3F)
+* [What is Mongo and Why is it Important to everyone?](What-is-MongoDB-and-Why-is-it-Important-to-Everyone-%3F)
 
 ## Guides
 
-* [Set up Mongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-Mongo)
-* [Set up RoboMongo](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/Set-up-RoboMongo)
-* [MongoDB Queries in a Nutshell](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/MongoDB-Queries-in-a-Nutshell)
-* [How to BackUp/Move a Mongo Database](https://github.com/BuroHappoldEngineering/Mongo_Toolkit/wiki/How-to-BackUp-a-Database%3F)
+* [Set up Mongo](Set-up-Mongo)
+* [Set up RoboMongo](Set-up-RoboMongo)
+* [MongoDB Queries in a Nutshell](MongoDB-Queries-in-a-Nutshell)
+* [How to BackUp/Move a Mongo Database](How-to-BackUp-a-Database%3F)
 
 ## Software You'll Need to Download
 
