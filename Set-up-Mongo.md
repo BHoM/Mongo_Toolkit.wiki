@@ -1,5 +1,5 @@
 ## Set up software
-First download and install [MongoDB](https://www.mongodb.com/) and build the [Mongo_Toolkit](https://github.com/BuroHappoldEngineering/Mongo_Toolkit).
+First download and install [MongoDB](https://www.mongodb.com/) and build the [Mongo_Toolkit](https://github.com/BHoM/Mongo_Toolkit).
 
 ## Set the right Mongo path on your computer
 
