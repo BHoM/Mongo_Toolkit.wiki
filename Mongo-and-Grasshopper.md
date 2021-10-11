@@ -2,7 +2,7 @@
 
 Using Mongo with Grasshopper can be useful if you want to store a lot of data or use the data you already have stored in a script. 
 
-To create a **MongoAdapter** in Grasshopper you need to use BHoM. Either search for _MongoAdapter_ or use _CreateAdapter_ and right click your way to a _MongoAdapter_. In the adapter you need to specify a _serverName, databaseName and collectionName_. 
+To create a **MongoAdapter** in Grasshopper you need to use BHoM. Either search for _MongoAdapter_ or use _CreateAdapter_ and right click your way to a _MongoAdapter_. In the adapter you need to specify a _serverName, databaseName_ and _collectionName_. 
 
 From this adapter you can use the _Pull_ or _Push_ components to get data to and from Mongo.  
 
