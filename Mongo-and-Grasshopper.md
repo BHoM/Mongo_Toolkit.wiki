@@ -14,4 +14,6 @@ To filter your data when using the _Pull_ component you can make a request. To d
 
 Create a panel and write your request there. For example if you want to get everything that has a _ResultCase_ as _100_ you will write: **{$match:{"ResultCase":100}}** in your panel. See _MongoDB queries in a Nutshell_ for more queries. 
 
+If you need to make really advanced request that require multiple lines, you can do one _CustomRequest_ per line and then feed them into a _BatchRequest_.
+
 ![mongo2](https://user-images.githubusercontent.com/89078569/136762266-71475909-2693-45b8-b2fe-33f1b02b619a.PNG)
