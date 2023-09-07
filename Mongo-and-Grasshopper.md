@@ -12,8 +12,16 @@ From this adapter you can use the _Pull_ or _Push_ components to get data to and
 
 To filter your data when using the _Pull_ component you can make a request. To do so you need to use a **CustomRequest** component. Either search for _CustomRequest_ or use _CreateRequest_ and right click your way to _Data, Requests, CustomRequest_. 
 
-Create a panel and write your request there. For example if you want to get everything that has a _ResultCase_ as _100_ you will write: **{$match:{"ResultCase":100}}** in your panel. See _MongoDB queries in a Nutshell_ for more queries. 
-
-If you need to make really advanced request that require multiple lines, you can do one _CustomRequest_ per line and then feed them into a _BatchRequest_.
+Create a panel and write your request there. For example if you want to get everything that has a _ResultCase_ as _100_ you will write: **{$match:{"ResultCase":100}}** in your panel. See _MongoDB queries in a Nutshell_ for more queries.
 
 ![mongo2](https://user-images.githubusercontent.com/89078569/136762266-71475909-2693-45b8-b2fe-33f1b02b619a.PNG)
+
+# **Pipelined Requests**
+
+To use requests that need to be pipelined, put each request with each other in a list, feed it into a _CustomRequest_ per line, then feed that into a _BatchRequest_
+
+For example, if you wanted to only get documents that have a _ResultCase_ as _100_, and only needed the _ResultData_ field, then you would construct it like this:
+
+![mongo3](https://github.com/BHoM/Mongo_Toolkit/assets/142492848/e4ec12a9-9d78-4783-9355-98102fc4de5c)
+
+
